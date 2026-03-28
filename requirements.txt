@@ -1,0 +1,8 @@
+google-adk>=1.0.0
+google-genai
+google-cloud-aiplatform
+mcp
+python-dotenv
+google-api-python-client>=2.100.0
+uvicorn
+fastapi
