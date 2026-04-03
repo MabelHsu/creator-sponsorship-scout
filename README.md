@@ -11,15 +11,15 @@ Built with [Google Agent Development Kit (ADK)](https://google.github.io/adk-doc
 The system uses an **LLM Agent** connected to a **YouTube MCP Server** via the Model Context Protocol (stdio transport):
 
 ```
-┌─────────────────────────┐    MCP (stdio)    ┌──────────────────────────┐
-│   ADK LlmAgent          │◄─────────────────►│  YouTube MCP Server      │
-│   sponsorship_scout      │                   │  (FastMCP)               │
-│                          │                   │                          │
-│  • Understands brief     │                   │  Tools:                  │
+┌──────────────────────────┐    MCP (stdio)    ┌───────────────────────────┐
+│   ADK LlmAgent           │◄─────────────────►│  YouTube MCP Server       │
+│   sponsorship_scout      │                   │  (FastMCP)                │
+│                          │                   │                           │
+│  • Understands brief     │                   │  Tools:                   │
 │  • Calls MCP tools       │                   │  • search_youtube_creators│
-│  • Analyzes channel data │                   │  • get_channel_details   │
-│  • Produces Top 3 list   │                   │  • get_channel_videos    │
-└─────────────────────────┘                    └────────────┬─────────────┘
+│  • Analyzes channel data │                   │  • get_channel_details    │
+│  • Produces Top 3 list   │                   │  • get_channel_videos     │
+└──────────────────────────┘                   └────────────┬──────────────┘
                                                             │
                                                             ▼
                                                    YouTube Data API v3
